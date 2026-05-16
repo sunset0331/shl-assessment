@@ -4,7 +4,7 @@ This is a stateless FastAPI service built for the SHL Assessment challenge. It u
 
 ## Live Deployment
 The API is publicly available and deployed at:
-*(Replace this with your deployed Render URL)*
+[https://shl-assessment-b6xx.onrender.com](https://shl-assessment-b6xx.onrender.com)
 
 **Endpoints:**
 - `GET /health` : Returns API health status.
