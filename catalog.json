@@ -1,0 +1,136 @@
+[
+  {
+    "entity_id": "4302",
+    "name": "Global Skills Development Report",
+    "link": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "scraped_at": "2026-05-08T10:40:21.464836+00:00",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Front Line Manager",
+      "Supervisor"
+    ],
+    "job_levels_raw": "Director, Entry-Level, Executive, General Population, Graduate, Manager, Mid-Professional, Front Line Manager, Supervisor,",
+    "languages": [],
+    "languages_raw": "",
+    "duration": "",
+    "duration_raw": "",
+    "status": "ok",
+    "remote": "yes",
+    "adaptive": "no",
+    "description": "This report is designed to be given to individuals who have completed the Global Skills Assessment (GSA). With coverage across the Great 8 Domains, this measure of self-reported behaviors offers a complete overview of their current skills. Participants receive actionable tips on leveraging their top skill strengths and how they might develop their growth skills.",
+    "keys": [
+      "Ability & Aptitude",
+      "Assessment Exercises",
+      "Biodata & Situational Judgment",
+      "Competencies",
+      "Development & 360",
+      "Personality & Behavior"
+    ]
+  },
+  {
+    "entity_id": "3827",
+    "name": ".NET Framework 4.5",
+    "link": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "scraped_at": "2026-05-08T10:39:46.810448+00:00",
+    "job_levels": [
+      "Professional Individual Contributor",
+      "Mid-Professional"
+    ],
+    "job_levels_raw": "Professional Individual Contributor, Mid-Professional,",
+    "languages": [
+      "English (USA)"
+    ],
+    "languages_raw": "English (USA),",
+    "duration": "30 minutes",
+    "duration_raw": "Approximate Completion Time in minutes = 30",
+    "status": "ok",
+    "remote": "yes",
+    "adaptive": "yes",
+    "description": "The.NET Framework 4.5 test measures knowledge of .NET environment. Designed for experienced users, this test covers the following topics: Application Development, Application Foundation, Data Modeling, Deployment, Diagnostics, Performance, Portability, and Security.",
+    "keys": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "entity_id": "4094",
+    "name": ".NET MVC (New)",
+    "link": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "scraped_at": "2026-05-08T10:39:53.276083+00:00",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_levels_raw": "Mid-Professional, Professional Individual Contributor,",
+    "languages": [
+      "English (USA)"
+    ],
+    "languages_raw": "English (USA),",
+    "duration": "17 minutes",
+    "duration_raw": "Approximate Completion Time in minutes = 17",
+    "status": "ok",
+    "remote": "yes",
+    "adaptive": "no",
+    "description": "Multi-choice test that measures the knowledge of Model-View-Controller (MVC) architecture, validation, security, routing, and areas.",
+    "keys": [
+      "Knowledge & Skills"
+    ]
+  },
+  {
+    "entity_id": "3984",
+    "name": "Automata (New)",
+    "link": "https://www.shl.com/products/product-catalog/view/automata-new/",
+    "scraped_at": "2026-05-08T10:46:29.710587+00:00",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_levels_raw": "Mid-Professional, Professional Individual Contributor,",
+    "languages": [
+      "English (USA)"
+    ],
+    "languages_raw": "English (USA),",
+    "duration": "45 minutes",
+    "duration_raw": "Approximate Completion Time in minutes = max 45",
+    "status": "ok",
+    "remote": "yes",
+    "adaptive": "no",
+    "description": "An AI-powered coding simulation assessment that evaluates candidate’s programming ability. Offers a familiar IDE environment available in over 40 different programming languages and tests candidates using real-world coding problems. \r\n \r\nYour use of this assessment product may be subject to New York City Law 144 (Regulation of the Use of Automated Employment Decision Tools) (dated July 5, 2023). Compliance with Law 144 is your responsibility.\r\nRead more on https://www.shl.com/legal/shl-us-regulatory-compliance/",
+    "keys": [
+      "Simulations"
+    ]
+  },
+  {
+    "entity_id": "743",
+    "name": "Executive Scenarios",
+    "link": "https://www.shl.com/products/product-catalog/view/executive-scenarios/",
+    "scraped_at": "2026-05-08T10:52:15.464974+00:00",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager"
+    ],
+    "job_levels_raw": "Director, Executive, Manager,",
+    "languages": [
+      "Italian",
+      "English (USA)",
+      "English International",
+      "Korean"
+    ],
+    "languages_raw": "Italian, English (USA), English International, Korean,",
+    "duration": "Untimed",
+    "duration_raw": "Approximate Completion Time in minutes = Untimed",
+    "status": "ok",
+    "remote": "yes",
+    "adaptive": "no",
+    "description": "Executive Scenarios is a unique test of Managerial Judgement - an individual’s ability to decide on effective ways of handling real life situations. It is specifically designed to assess judgement in Executives; a group who typically has significant work experience to draw on. It consists of hypothetical scenarios, each followed by several possible responses. Candidates rate the effectiveness of each response, using a 6-point scale, from highly undesirable to highly desirable. It can be used for recruitment, selection, training and development, performance management and coaching in a variety of functions and industries.\r\n\r\nReports available: \r\n\r\nExecutive Scenarios Narrative Report:  A participant focused report that contains;  \r\n - Executive Scenarios profile\r\n - VERY detailed narrative feedback of each of the 4 scales;  Managerial Judgement, Managing Objectives, People Management and Reputation Management.\r\n - Development tips for each of the 6 style scales;  Leading and Managing the work, Using external help, One-to-one, Workforce, Organisational support, Commercial support.\r\n\r\nExecutive Scenarios Profile: Displays all scores on these scales in terms of four types of norm system; T-scores, Percentiles, Stens and Grades.",
+    "keys": [
+      "Biodata & Situational Judgment"
+    ]
+  }
+]
